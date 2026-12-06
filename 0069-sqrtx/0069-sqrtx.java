@@ -7,7 +7,7 @@ class Solution {
         while(left<=right){
             int mid = left+(right-left)/2;
 
-            long midd = mid*mid;
+            long midd = (long) mid*mid;
             if(midd==x){
                 return mid;
             }
